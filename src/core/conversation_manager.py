@@ -219,7 +219,7 @@ class ConversationManager:
             self.state = ConversationState.COLLECTING_NAME
             return (
                 "Hello and welcome to TalentScout! I'm here to run a short initial screening to collect a few details and "
-                "ask some technical questions tailored to your skills. This should take about 10-15 minutes. To start, "
+                "ask some technical questions tailored to your skills. This should take about 25-30 minutes. To start, "
                 "what's your full name?"
             )
 
