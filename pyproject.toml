@@ -14,12 +14,12 @@ authors = [
 ]
 keywords = ["chatbot", "hiring", "recruitment", "llm", "streamlit", "ai"]
 dependencies = [
-    "cryptography>=45.0.6",
+    "cryptography>=46.0.7",
     "email-validator>=2.3.0",
     "loguru>=0.7.3",
     "openai>=1.102.0",
     "phonenumbers>=9.0.12",
-    "python-dotenv>=1.1.1",
+    "python-dotenv>=1.2.2",
     "streamlit>=1.49.0",
 ]
 
